@@ -13,4 +13,4 @@ can be found <a href="https://tomassoltinsky.github.io/files/CV_TS_full.pdf" tar
 
 <br>
 
-Update on 1.12.2026.
+Updated on 1.12.2026.
