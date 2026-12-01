@@ -10,3 +10,7 @@ redirect_from:
 {% include base_path %}
 
 can be found <a href="https://tomassoltinsky.github.io/files/CV_TS_full.pdf" target="_blank">here</a>.
+
+<br>
+
+Update on 1.12.2026.
